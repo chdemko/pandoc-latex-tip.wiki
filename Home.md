@@ -30,6 +30,11 @@ Each icon is either:
 
 If only an icon name is specified, the color is assumed to be `Black`.
 
+The following LaTeX packages are required:
+
+* `marginnote`
+* `etoolbox`
+
 Example
 -------
 
