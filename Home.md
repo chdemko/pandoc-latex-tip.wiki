@@ -35,6 +35,18 @@ The following LaTeX packages are required:
 * `marginnote`
 * `etoolbox`
 
+Installation on Ubuntu
+----------------------
+
+On Ubuntu you have to install
+
+~~~
+$ sudo apt-get build-dep python-imaging
+$ sudo apt-get install libjpeg8 libjpeg62-dev libfreetype6 libfreetype6-dev
+~~~
+
+before *pandoc-latex-tip*
+
 Example
 -------
 
