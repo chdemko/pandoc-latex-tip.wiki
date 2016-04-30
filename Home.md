@@ -35,8 +35,6 @@ The following LaTeX packages are required:
 * `marginnote`
 * `etoolbox`
 
-before *pandoc-latex-tip*
-
 Example
 -------
 
