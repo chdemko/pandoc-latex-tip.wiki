@@ -1,23 +1,23 @@
 Explanation
 -----------
 
-In the metadata block, specific set of classes can be defined to decorate HTML `div` tag by icons generated from the [Font-Awesome icons collection](https://fortawesome.github.io) created by Dave Gandy and licensed under the [SIL OFL 1.1](http://fontawesome.io/license/)
+In the metadata block, specific set of classes can be defined to decorate HTML `span` tag by icons generated from the [Font-Awesome icons collection](https://fortawesome.github.io) created by Dave Gandy and licensed under the [SIL OFL 1.1](http://fontawesome.io/license/)
 
-The metadata block add information using the `latex-tip` entry by a list of definitions:
+The metadata block add information using the `pandoc-latex-tip` entry by a list of definitions:
 
 ~~~
-latex-tip:
+pandoc-latex-tip:
   - classes: [tip, error]
     icons: [bug]
   - classes: [tip]
 ~~~
 
-The metadata block above is used to add a `bug` icon to `div`s which have `tip` and `error` classes and a generic icon to `div`s that have only a `tip` class.
+The metadata block above is used to add a `bug` icon to `span`s which have `tip` and `error` classes and a generic icon to `span`s that have only a `tip` class.
 
-Each entry of `latex-tip` is a YAML dictionary containing:
+Each entry of `pandoc-latex-tip` is a YAML dictionary containing:
 
-* `classes`: the set of classes of the `div`s to which the transformation will be applied. This parameter is mandatory.
-* `icons`: the list of icons that will decorate the `div`s (`[exclamation-circle]` by default)
+* `classes`: the set of classes of the `span`s to which the transformation will be applied. This parameter is mandatory.
+* `icons`: the list of icons that will decorate the `span`s (`[exclamation-circle]` by default)
 * `size`: the size of the rendered icons (`18` by default)
 * `position`: the position of the icons (`left` by default or `right`)
 
