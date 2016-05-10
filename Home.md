@@ -1,7 +1,7 @@
 Explanation
 -----------
 
-In the metadata block, specific set of classes can be defined to decorate HTML `span` tag by icons generated from the [Font-Awesome icons collection](https://fortawesome.github.io) created by Dave Gandy and licensed under the [SIL OFL 1.1](http://fontawesome.io/license/)
+In the metadata block, specific set of classes can be defined to decorate HTML `span` tag by icons generated from the [Font-Awesome icons collection](http://fontawesome.io/) created by Dave Gandy and licensed under the [SIL OFL 1.1](http://fontawesome.io/license/)
 
 The metadata block add information using the `pandoc-latex-tip` entry by a list of definitions:
 
@@ -42,4 +42,3 @@ Demonstration: Using [pandoc-latex-tip-sample.txt] as input gives output file in
 
 [pandoc-latex-tip-sample.txt]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-tip/images/pandoc-latex-tip-sample.txt
 [pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-tip/images/pandoc-latex-tip-sample.pdf
-
