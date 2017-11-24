@@ -41,4 +41,4 @@ Example
 Demonstration: Using [pandoc-latex-tip-sample.txt] as input gives output file in [pdf].
 
 [pandoc-latex-tip-sample.txt]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-tip/images/pandoc-latex-tip-sample.txt
-[pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-tip/images/pandoc-latex-tip-sample.pdf
+[pdf]: https://raw.githubusercontent.com/wiki/chdemko/pandoc-latex-tip/images/pandoc-latex-tip-sample.pdfWelcome to the pandoc-latex-fontsize wiki!
