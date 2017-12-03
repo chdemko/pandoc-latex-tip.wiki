@@ -1,7 +1,7 @@
 Explanation
 -----------
 
-In the metadata block, specific set of classes can be defined to decorate HTML `span` and `div` tags by icons generated from the [Font-Awesome icons collection](http://fontawesome.io/) created by Dave Gandy and licensed under the [SIL OFL 1.1](http://fontawesome.io/license/)
+In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from the [Font-Awesome icons collection](http://fontawesome.io/) created by Dave Gandy and licensed under the [SIL OFL 1.1](http://fontawesome.io/license/). It's also possible to specify a tip on such an element using description by attribute.
 
 The metadata block add information using the `pandoc-latex-tip` entry by a list of definitions:
 
@@ -20,15 +20,23 @@ Each entry of `pandoc-latex-tip` is a YAML dictionary containing:
 * `icons`: the list of icons that will decorate the `span`s and `div`s (`[exclamation-circle]` by default)
 * `size`: the size of the rendered icons (`18` by default)
 * `position`: the position of the icons (`left` by default or `right`)
+* `color`: the default color for icons which do not have a color description by themselves
 
 Each icon is either:
 
 * an icon name taken from the [Font-Awesome icons collection](http://fontawesome.io/icons/)
 * a YAML object containing
   - a `name` property (for the icon)
-  - a `color` property taken from the [X11 color collection](https://www.w3.org/TR/2002/WD-css3-color-20020219/#x11-color)
+  - a `color` property taken from the [X11 color collection](https://www.w3.org/TR/css3-color/#svg-color)
 
-If only an icon name is specified, the color is assumed to be `Black`.
+If only an icon name is specified (in this case, you can simply put its name instead of inserting it in a list), the color is assumed to be `Black`.
+
+It's also possible to specify a tip for individual elements using attribute description:
+
+* `latex-tip-icon`: the name of the icon
+* `latex-tip-size`: the size of the rendered icon (`18` by default)
+* `latex-tip-position`: the position of the icon (`left` by default or `right`)
+* `latex-tip-color`: the color for the icon (black by default)
 
 The following LaTeX packages are required:
 
