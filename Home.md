@@ -1,7 +1,7 @@
 Explanation
 -----------
 
-In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from the [Font-Awesome icons collection](http://fontawesome.io/) created by Dave Gandy and licensed under the [SIL OFL 1.1](http://fontawesome.io/license/). It's also possible to specify a tip on such an element using description by attribute.
+In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from the [Font-Awesome icons collection 4.7.0 (Font Awesome by Dave Gandy - https://fontawesome.com/v4.7.0/)](https://fontawesome.com/v4.7.0/) licensed under the [SIL OFL 1.1](https://fontawesome.com/license/). It's also possible to specify a tip on such an element using description by attribute.
 
 The metadata block add information using the `pandoc-latex-tip` entry by a list of definitions:
 
