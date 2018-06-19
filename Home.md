@@ -1,7 +1,7 @@
 Explanation
 -----------
 
-In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from the [Font-Awesome icons collection 4.7.0 (Font Awesome by Dave Gandy - https://fontawesome.com/v4.7.0/)](https://fontawesome.com/v4.7.0/) licensed under the [SIL OFL 1.1](https://fontawesome.com/license/). It's also possible to specify a tip on such an element using description by attribute.
+In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from the [Font-Awesome icons collection (Font Awesome by Dave Gandy - https://fontawesome.com/)](https://fontawesome.com/) licensed under the [SIL OFL 1.1](https://fontawesome.com/license/). It's also possible to specify a tip on such an element using description by attribute.
 
 The metadata block add information using the `pandoc-latex-tip` entry by a list of definitions:
 
@@ -24,19 +24,24 @@ Each entry of `pandoc-latex-tip` is a YAML dictionary containing:
 
 Each icon is either:
 
-* an icon name taken from the [Font-Awesome icons collection](http://fontawesome.io/icons/)
+* an icon name taken from the [Font-Awesome icons collection 4.7.0](https://fontawesome.com/v4.7.0/)
 * a YAML object containing
   - a `name` property (for the icon)
   - a `color` property taken from the [X11 color collection](https://www.w3.org/TR/css3-color/#svg-color)
+  - a Font-Awesome `version` property (either `4.7` or `5.0`)
+  - a Font-Awesome `variant` property (Font-Awesome `5.0` version define 3 variants `brands`, `regular`, `solid`)
 
-If only an icon name is specified (in this case, you can simply put its name instead of inserting it in a list), the color is assumed to be `Black`.
+
+If only an icon name is specified (in this case, you can simply put its name instead of inserting it in a list), the color is assumed to be `Black`, the version is assumed to be `4.7` and the variant is assumed to be `regular`.
 
 It's also possible to specify a tip for individual elements using attribute description:
 
 * `latex-tip-icon`: the name of the icon
 * `latex-tip-size`: the size of the rendered icon (`18` by default)
 * `latex-tip-position`: the position of the icon (`left` by default or `right`)
-* `latex-tip-color`: the color for the icon (black by default)
+* `latex-tip-color`: the color for the icon (`black` by default)
+* `latex-tip-version`: the Font-Awesome `version` property (`4.7` by default)
+* `latex-tip-variant`: the Font-Awesome `variant` property (`regular` by default)
 
 The following LaTeX packages are required:
 
