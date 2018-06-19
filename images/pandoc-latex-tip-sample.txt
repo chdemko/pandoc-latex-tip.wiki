@@ -7,7 +7,7 @@ pandoc-latex-tip:
     size: 36
     position: right
   - classes: [tip, listing]
-    icons: [{name: file-text, color: darksalmon}]
+    icons: [{name: file-text, color: darksalmon}, {name: balance-scale, color: orange, version: 5.0, variant: solid}]
     size: 36
     position: right
   - classes: [tip]
