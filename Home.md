@@ -1,7 +1,15 @@
 Explanation
 -----------
 
-In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from the [Font-Awesome icons collection (Font Awesome by Dave Gandy - https://fontawesome.com/)](https://fontawesome.com/) licensed under the [SIL OFL 1.1](https://fontawesome.com/license/). It's also possible to specify a tip on such an element using description by attribute.
+In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from popular icon collections;
+
+Collection name | Versions | Author                                                          | License
+--------------- | ---------|-----------------------------------------------------------------|--------
+Font-Awesome    | 4.7 5.0  |[Dave Gandy - https://fontawesome.com/](https://fontawesome.com/)|[SIL OFL 1.1](https://fontawesome.com/license/)
+Glyphicons      | 3.3      |[Jan Kovarik - https://glyphicons.com/](https://glyphicons.com/) |[MIT](https://github.com/twbs/bootstrap/blob/v3.3.7/LICENSE)
+Material Design | 2.4      |[Austin Andrews & Google - https://materialdesignicons.com/](https://materialdesignicons.com/) |[SIL OFL 1.1](https://github.com/Templarian/MaterialDesign/blob/master/LICENSE)
+
+It's also possible to specify a tip on such an element using description by attribute.
 
 The metadata block add information using the `pandoc-latex-tip` entry by a list of definitions:
 
@@ -28,8 +36,9 @@ Each icon is either:
 * a YAML object containing
   - a `name` property (for the icon)
   - a `color` property taken from the [X11 color collection](https://www.w3.org/TR/css3-color/#svg-color)
-  - a Font-Awesome `version` property (either `4.7` or `5.0`)
-  - a Font-Awesome `variant` property (Font-Awesome `5.0` version define 3 variants `brands`, `regular`, `solid`)
+  - a icon collection `name` property (either `fontawesome`, `glyphicons` or `materialdesign`)
+  - a icon collection `version` property (`4.7` or `5.0` for `fontawesome`, `3.3` for `glyphicons` and `2.4` for `materialdesign`)
+  - a icon collection `variant` property (Font-Awesome `5.0` version define 3 variants `brands`, `regular`, `solid`)
 
 
 If only an icon name is specified (in this case, you can simply put its name instead of inserting it in a list), the color is assumed to be `Black`, the version is assumed to be `4.7` and the variant is assumed to be `regular`.
