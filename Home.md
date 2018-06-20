@@ -3,11 +3,11 @@ Explanation
 
 In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from popular icon collections:
 
-Collection name | Versions | Author                                                          | License
---------------- | ---------|-----------------------------------------------------------------|--------
-Font-Awesome    | 4.7 5.0  |[Dave Gandy - https://fontawesome.com/](https://fontawesome.com/)|[SIL OFL 1.1](https://fontawesome.com/license/)
-Glyphicons      | 3.3      |[Jan Kovarik - https://glyphicons.com/](https://glyphicons.com/) |[MIT](https://github.com/twbs/bootstrap/blob/v3.3.7/LICENSE)
-Material Design | 2.4      |[Austin Andrews & Google - https://materialdesignicons.com/](https://materialdesignicons.com/) |[SIL OFL 1.1](https://github.com/Templarian/MaterialDesign/blob/master/LICENSE)
+Collection name | Versions  | Author                                                          | License
+--------------- | ----------|-----------------------------------------------------------------|--------
+Font-Awesome    | 4.7, 5.0  |[Dave Gandy - https://fontawesome.com/](https://fontawesome.com/)|[SIL OFL 1.1](https://fontawesome.com/license/)
+Glyphicons      | 3.3       |[Jan Kovarik - https://glyphicons.com/](https://glyphicons.com/) |[MIT](https://github.com/twbs/bootstrap/blob/v3.3.7/LICENSE)
+Material Design | 2.4       |[Austin Andrews & Google - https://materialdesignicons.com/](https://materialdesignicons.com/) |[SIL OFL 1.1](https://github.com/Templarian/MaterialDesign/blob/master/LICENSE)
 
 It's also possible to specify a tip on such an element using description by attribute.
 
