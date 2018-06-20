@@ -1,7 +1,7 @@
 Explanation
 -----------
 
-In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from popular icon collections;
+In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from popular icon collections:
 
 Collection name | Versions | Author                                                          | License
 --------------- | ---------|-----------------------------------------------------------------|--------
@@ -49,8 +49,9 @@ It's also possible to specify a tip for individual elements using attribute desc
 * `latex-tip-size`: the size of the rendered icon (`18` by default)
 * `latex-tip-position`: the position of the icon (`left` by default or `right`)
 * `latex-tip-color`: the color for the icon (`black` by default)
-* `latex-tip-version`: the Font-Awesome `version` property (`4.7` by default)
-* `latex-tip-variant`: the Font-Awesome `variant` property (`regular` by default)
+* `latex-tip-name`: the collection `name` property (`fontawesome` by default)
+* `latex-tip-version`: the collection `version` property (`4.7` by default)
+* `latex-tip-variant`: the collection `variant` property (`regular` by default)
 
 The following LaTeX packages are required:
 
