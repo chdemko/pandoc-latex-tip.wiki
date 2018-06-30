@@ -13,7 +13,7 @@ It's also possible to specify a tip on such an element using description by attr
 
 The metadata block add information using the `pandoc-latex-tip` entry by a list of definitions:
 
-~~~
+~~~yaml
 pandoc-latex-tip:
   - classes: [tip, error]
     icons: [bug]
