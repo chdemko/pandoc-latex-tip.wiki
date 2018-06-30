@@ -39,7 +39,7 @@ Each icon is either:
   - an icon collection `name` property (either `fontawesome`, `glyphicons` or `materialdesign`)
   - an icon collection `version` property (`4.7` or `5.0` for `fontawesome`, `3.3` for `glyphicons` and `2.4` for `materialdesign`)
   - an icon collection `variant` property (Font-Awesome `5.0` version define 3 variants `brands`, `regular`, `solid`)
-  - an icon `link` property to make the icon clickable
+  - a `link` property to make the icon clickable
 
 
 If only an icon name is specified (in this case, you can simply put its name instead of inserting it in a list), the color is assumed to be `Black`, the version is assumed to be `4.7` and the variant is assumed to be `regular`.
