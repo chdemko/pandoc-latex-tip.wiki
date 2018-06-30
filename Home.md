@@ -3,7 +3,7 @@ Explanation
 
 In the metadata block, specific set of classes can be defined to decorate HTML `span`, `div`, `code` or `codeblock` elements by icons generated from popular icon collections:
 
-Collection name | Versions  | Author                                                          | License
+Collection      | Versions  | Author                                                          | License
 --------------- | ----------|-----------------------------------------------------------------|--------
 Font-Awesome    | 4.7, 5.0  |[Dave Gandy - https://fontawesome.com/](https://fontawesome.com/)|[SIL OFL 1.1](https://fontawesome.com/license/)
 Glyphicons      | 3.3       |[Jan Kovarik - https://glyphicons.com/](https://glyphicons.com/) |[MIT](https://github.com/twbs/bootstrap/blob/v3.3.7/LICENSE)
