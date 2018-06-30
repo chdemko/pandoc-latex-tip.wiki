@@ -36,9 +36,10 @@ Each icon is either:
 * a YAML object containing
   - a `name` property (for the icon)
   - a `color` property taken from the [X11 color collection](https://www.w3.org/TR/css3-color/#svg-color)
-  - a icon collection `name` property (either `fontawesome`, `glyphicons` or `materialdesign`)
-  - a icon collection `version` property (`4.7` or `5.0` for `fontawesome`, `3.3` for `glyphicons` and `2.4` for `materialdesign`)
-  - a icon collection `variant` property (Font-Awesome `5.0` version define 3 variants `brands`, `regular`, `solid`)
+  - an icon collection `name` property (either `fontawesome`, `glyphicons` or `materialdesign`)
+  - an icon collection `version` property (`4.7` or `5.0` for `fontawesome`, `3.3` for `glyphicons` and `2.4` for `materialdesign`)
+  - an icon collection `variant` property (Font-Awesome `5.0` version define 3 variants `brands`, `regular`, `solid`)
+  - an icon `link` property to make the icon clickable
 
 
 If only an icon name is specified (in this case, you can simply put its name instead of inserting it in a list), the color is assumed to be `Black`, the version is assumed to be `4.7` and the variant is assumed to be `regular`.
@@ -52,6 +53,7 @@ It's also possible to specify a tip for individual elements using attribute desc
 * `latex-tip-name`: the collection `name` property (`fontawesome` by default)
 * `latex-tip-version`: the collection `version` property (`4.7` by default)
 * `latex-tip-variant`: the collection `variant` property (`regular` by default)
+* `latex-tip-link`: a link for the clickable icon
 
 The following LaTeX packages are required:
 
