@@ -20,7 +20,7 @@ pandoc-latex-tip:
   - classes: [tip]
 ~~~
 
-The metadata block above is used to add a `bug` icon to `span`s and `div`s which have `tip` and `error` classes and a generic icon to `span`s and `div`s that have only a `tip` class.
+The metadata block above is used to add a `bug` icon to `span`, `div`, `code` or `codeblock` elements which have `tip` and `error` classes and a generic icon to `span`, `div`, `code` or `codeblock` elements that have only a `tip` class.
 
 Each entry of `pandoc-latex-tip` is a YAML dictionary containing:
 
