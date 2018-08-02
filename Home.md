@@ -20,12 +20,12 @@ pandoc-latex-tip:
   - classes: [tip]
 ~~~
 
-The metadata block above is used to add a `bug` icon to `span`s and `div`s which have `tip` and `error` classes and a generic icon to `span`s and `div`s that have only a `tip` class.
+The metadata block above is used to add a `bug` icon to `span`, `div`, `code` or `codeblock` elements which have `tip` and `error` classes and a generic icon to `span`, `div`, `code` or `codeblock` elements that have only a `tip` class.
 
 Each entry of `pandoc-latex-tip` is a YAML dictionary containing:
 
-* `classes`: the set of classes of the `span`s and `div`s to which the transformation will be applied. This parameter is mandatory.
-* `icons`: the list of icons that will decorate the `span`s and `div`s (`[exclamation-circle]` by default)
+* `classes`: the set of classes of the `span`, `div`, `code` or `codeblock` elements to which the transformation will be applied. This parameter is mandatory.
+* `icons`: the list of icons that will decorate the `span`, `div`, `code` or `codeblock` elements (`[exclamation-circle]` by default)
 * `size`: the size of the rendered icons (`18` by default)
 * `position`: the position of the icons (`left` by default or `right`)
 * `color`: the default color for icons which do not have a color description by themselves
@@ -40,7 +40,6 @@ Each icon is either:
   - an icon collection `version` property (`4.7` or `5.x` for `fontawesome`, `3.3` for `glyphicons` and `2.x` for `materialdesign`)
   - an icon collection `variant` property (Font-Awesome `5.x` version define 3 variants `brands`, `regular`, `solid`)
   - a `link` property to make the icon clickable
-
 
 If only an icon name is specified (in this case, you can simply put its name instead of inserting it in a list), the color is assumed to be `Black`, the version is assumed to be `4.7` and the variant is assumed to be `regular`.
 
