@@ -7,11 +7,11 @@ pandoc-latex-tip:
     size: 36
     position: right
   - classes: [tip, listing]
-    icons: [{name: file-text, color: darksalmon}, {name: balance-scale, color: orange, version: 5.0, variant: solid}]
+    icons: [{name: file-text, color: darksalmon}, {name: balance-scale, color: orange, version: 5.x, variant: solid}]
     size: 36
     position: right
   - classes: [barcode]
-    icons: [{name: barcode, color: aquamarine}, {name: barcode, collection: glyphicons, color: lightcoral, version: 3.3, variant: regular}, {name: barcode, collection: materialdesign, color: gold, version: 2.4, variant: regular}]
+    icons: [{name: barcode, color: aquamarine}, {name: barcode, collection: glyphicons, color: lightcoral, version: 3.3, variant: regular}, {name: barcode, collection: materialdesign, color: gold, version: 2.x, variant: regular}]
     size: 18
     position: left
   - classes: [tip]

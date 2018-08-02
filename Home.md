@@ -5,9 +5,9 @@ In the metadata block, specific set of classes can be defined to decorate HTML `
 
 Collection      | Versions  | Author                                                          | License
 --------------- | ----------|-----------------------------------------------------------------|--------
-Font-Awesome    | 4.7, 5.0  |[Dave Gandy - https://fontawesome.com/](https://fontawesome.com/)|[SIL OFL 1.1](https://fontawesome.com/license/)
+Font-Awesome    | 4.7, 5.x  |[Dave Gandy - https://fontawesome.com/](https://fontawesome.com/)|[SIL OFL 1.1](https://fontawesome.com/license/)
 Glyphicons      | 3.3       |[Jan Kovarik - https://glyphicons.com/](https://glyphicons.com/) |[MIT](https://github.com/twbs/bootstrap/blob/v3.3.7/LICENSE)
-Material Design | 2.4       |[Austin Andrews & Google - https://materialdesignicons.com/](https://materialdesignicons.com/) |[SIL OFL 1.1](https://github.com/Templarian/MaterialDesign/blob/master/LICENSE)
+Material Design | 2.x       |[Austin Andrews & Google - https://materialdesignicons.com/](https://materialdesignicons.com/) |[SIL OFL 1.1](https://github.com/Templarian/MaterialDesign/blob/master/LICENSE)
 
 It's also possible to specify a tip on such an element using description by attribute.
 
@@ -37,8 +37,8 @@ Each icon is either:
   - a `name` property (for the icon)
   - a `color` property taken from the [X11 color collection](https://www.w3.org/TR/css3-color/#svg-color)
   - an icon collection `name` property (either `fontawesome`, `glyphicons` or `materialdesign`)
-  - an icon collection `version` property (`4.7` or `5.0` for `fontawesome`, `3.3` for `glyphicons` and `2.4` for `materialdesign`)
-  - an icon collection `variant` property (Font-Awesome `5.0` version define 3 variants `brands`, `regular`, `solid`)
+  - an icon collection `version` property (`4.7` or `5.x` for `fontawesome`, `3.3` for `glyphicons` and `2.x` for `materialdesign`)
+  - an icon collection `variant` property (Font-Awesome `5.x` version define 3 variants `brands`, `regular`, `solid`)
   - a `link` property to make the icon clickable
 
 
